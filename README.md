@@ -3,6 +3,8 @@
 ![SoroushTechCraft](https://img.shields.io/badge/SOROUSH%20TECH%20CRAFT-Black%20%2F%20Emerald-00E676?style=for-the-badge&labelColor=111111)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/soroushtechcraft/From-Scratch-ML?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/soroushtechcraft/From-Scratch-ML?style=for-the-badge)
 
 **Classic and modern machine learning algorithms implemented from scratch in pure Python.**
 
@@ -26,9 +28,9 @@ The goal is deep understanding of the mathematics and engineering decisions behi
 | ML-002 | Logistic Regression | ✅ |
 | ML-003 | K-Means Clustering | ✅ |
 | ML-004 | PCA (via SVD) | ✅ |
-| ML-005 | Decision Tree (CART) | 🚧 |
-| ML-006 | Random Forest | Planned |
-| ML-007 | Naive Bayes | Planned |
+| ML-005 | Gaussian Naive Bayes | ✅ |
+| ML-006 | Decision Tree (CART) | 🚧 |
+| ML-007 | Random Forest | Planned |
 | ML-008 | k-NN | Planned |
 | ML-009 | Soft-Margin SVM | Planned |
 | ML-010 | MLP + Backpropagation | Planned |
@@ -40,17 +42,6 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 pytest -v
-```
-
-## Structure
-
-```
-algorithms/
-  linear_regression/
-  logistic_regression/
-  kmeans/
-  pca/
-tests/
 ```
 
 ## License
